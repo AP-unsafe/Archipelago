@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = [
+  "src/chart",
+  "src/admiralty",
+  "src/harness",
+  "src/ships/*",
+  "src/islands/*",
+]
+
+[workspace.dependencies]
+chart = { path = "src/chart" }
+admiralty = { path = "src/admiralty" }
