@@ -11,3 +11,6 @@ members = [
 [workspace.dependencies]
 chart = { path = "src/chart" }
 admiralty = { path = "src/admiralty" }
+shared = {package="ap-2026-common-code-shared", git="https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", branch = "conformance-feat-chart"}
+geometry = {package="ap-2026-common-code-geometry", git="https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", branch = "conformance-feat-chart"}
+conformance = {package="ap-2026-common-code-conformance", git="https://github.com/SharedCode-UniTn-AP-2026/Common_Code-AP_2026.git", branch = "conformance-feat-chart"}
